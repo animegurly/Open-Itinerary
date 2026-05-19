@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Supermercado+One&display=swap');
+body{
+    font-family: supermercado one;
+    background-color: #dbd3d8;
+    text-align: center;
+    color: #091216;
+}
+nav{
+background-color: #223843;
+margin: 0;
+padding: 25px
+}
+#navigation{
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px
+}
+span{
+    margin-right: 38%;
+    color:  #a9ccdc;
+    font-size: 24px
+}
+img{
+    width: 300px
+}
+a{
+    color:#feae6d; 
+}

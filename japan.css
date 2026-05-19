@@ -1,0 +1,28 @@
+
+.slide{
+    display: none;
+}
+.row:after{
+    content:"";
+    display:table;
+}
+.column{
+    float: left;
+    width: 16.66%
+}
+.image{
+    opacity: 0.5
+}
+.image:hover{
+    opacity: 1;
+}
+.image{
+    width: 100%;
+}
+img{
+    text-align: center;
+}
+#flag{
+    padding-right: 70%;
+    padding-left: 37%;
+}
